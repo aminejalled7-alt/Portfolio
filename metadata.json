@@ -1,0 +1,6 @@
+{
+  "name": "Portfolio Étudiant",
+  "description": "Portfolio étudiant moderne, sombre et futuriste mettant en valeur des projets en robotique, électronique et programmation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
